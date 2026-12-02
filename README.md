@@ -15,7 +15,7 @@
 </p>
 
 <p align="center">
-  <a href="#releases"><img src="docs/assets/version.svg" alt="Version 0.0.1"></a>
+  <a href="#releases"><img src="docs/assets/version.svg?v=0.0.2" alt="Version 0.0.2"></a>
   <img src="docs/assets/macos.svg" alt="macOS 13 or later">
   <img src="docs/assets/architecture.svg" alt="Apple Silicon and Intel Macs">
   <a href="LICENSE"><img src="docs/assets/license.svg" alt="License: Personal Use"></a>
@@ -117,7 +117,7 @@ Developer: Alexey Dvoryaninov
 
 Email: [click here](mailto:lexxzone@gmail.com)
 
-app version 0.0.1
+app version 0.0.2
 
 ## License
 
@@ -125,6 +125,10 @@ Licensed under the [lang-fn Personal Use License](LICENSE), version 1.0.
 Free of charge for personal, non-commercial use only.
 
 ## Releases
+
+### v 0.0.2
+
+- Expanded the description in the app's user interface.
 
 ### v 0.0.1
 
